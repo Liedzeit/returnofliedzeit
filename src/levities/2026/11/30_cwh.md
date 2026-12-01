@@ -1,6 +1,6 @@
 ---
-title: "Adams Acht"
-date: "2026-10-31"
+title: "Wild Horse Nine"
+date: "2026-11-30"
 tags: ["levity", "cinema"]
 keywords: ["John Malkovich", "Sam Rockwell","Steve Buscemi","Martin McDonagh"]
 backgroundImage: "/assets/img/cinema.png"
