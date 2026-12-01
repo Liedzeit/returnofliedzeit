@@ -2,7 +2,7 @@
 title: "Adams Acht"
 date: "2026-10-31"
 tags: ["levity", "cinema"]
-keywords: ["John Malkovich", "Sam Rockwell","Steve Buscemi,"Martin McDonagh"]
+keywords: ["John Malkovich", "Sam Rockwell","Steve Buscemi","Martin McDonagh"]
 backgroundImage: "/assets/img/cinema.png"
 --- 
 Die Trailer haben mich nicht gerade umgehauen, und ich glaubte, auf diesen Film verzichten zu dürfen. Aber dann habe ich mich doch überreden lassen, von wegen sicherer Oscar-Kandidat, und Martin McDonagh habe doch schon so tolle Filme gemacht (wobei ich Banshees so gut auch wieder nicht fand.)
