@@ -1,5 +1,5 @@
 ---
-title: "Next to King"
+title: "My name is Michael Caine. (Not many people know this.)"
 date: "2026-12-02"
 tags: ["levity","obi"]
 keywords: ["Michael Caine","Sean Connery","Peter O’Toole"]
