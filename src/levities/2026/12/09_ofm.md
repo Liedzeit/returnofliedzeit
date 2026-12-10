@@ -1,6 +1,6 @@
 ---
-title: "Spirit"
-date: "2026-12-08"
+title: "The Spirit"
+date: "2026-12-09"
 tags: ["levity","obi"]
 keywords: ["Frank Miller","Klaus Janson","Roger McKenzie","Will Eisner"]
 backgroundImage: "/assets/img/grave.jpg"
