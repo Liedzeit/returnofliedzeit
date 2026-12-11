@@ -30,7 +30,9 @@ In American Pie ging es irgendwie um Buddy Holly und Richie Valens und den Big B
 </i>
 </ul>
 </br>
+
 So schwierig ist das zum Glück nicht.
+
 </br>
 <ul class="no-bullets">
 <i>
@@ -40,7 +42,7 @@ So schwierig ist das zum Glück nicht.
 </ul>
 </br>
 
-Wie schön die Melodie ist (frag Brian Wilson)! Und ganz anders als American Pie. Wie kann ein einzelner Mensch zwei Lieder für die Ewigkeit schreiben? (Das haben zum Beispiel die Beatles, bei all ihrer Genialität nicht geschafft.) 
+Wie schön die Melodie ist (frag Brian Wilson)! Und ganz anders als American Pie. Wie kann ein einzelner Mensch zwei Lieder für die Ewigkeit schreiben? (Das haben zum Beispiel die Beatles, bei all ihrer Genialität, nicht geschafft.) 
 </br>
 
 <ul class="no-bullets">
@@ -52,7 +54,7 @@ Wie schön die Melodie ist (frag Brian Wilson)! Und ganz anders als American Pie
 </ul>
 </br>
 
-In Wirklichkeit steht American Pie natürlich noch einmal auf einer anderen Ebene. Ein Lied, das wirklich jeder kennt (womöglich durch Madonna, deren Cover ich ihr nicht vorwerfen möchte), und die gesamte amerikanische Kultur zusammenfasst. (Der südkoreanische Präsident singt es dem verblüfften Joe Biden vor. Da bleibt kein Auge tränenleer.) Und der Text ist noch geheimnisvoller. Drove my chevy to the levee. 
+In Wirklichkeit steht American Pie natürlich noch einmal auf einer anderen Ebene. Ein Lied, das wirklich jeder kennt (womöglich durch Madonna, deren Cover ich ihr nicht vorwerfen möchte), und die gesamte amerikanische Kultur zusammenfasst. (Der südkoreanische Präsident singt es dem verblüfften Joe Biden vor. Da bleibt kein Auge tränenleer.) Und der Text ist noch geheimnisvoller mit Jester und King. Drove my chevy to the levee. 
 
 Something touched me deep inside, the day the music died.
 
