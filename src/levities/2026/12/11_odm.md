@@ -48,7 +48,7 @@ Wie schön die Melodie ist (frag Brian Wilson)! Und ganz anders als American Pie
 <ul class="no-bullets">
 <i>
 <li>You took your life, as lovers often do</li>
-<li>But I could've told you, Vincent/<li>
+<li>But I could've told you, Vincent<li>
 <li>This world was never meant for one as beautiful as you</li>
 </i>
 </ul>
