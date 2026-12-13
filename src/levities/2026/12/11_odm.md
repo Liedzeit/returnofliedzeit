@@ -7,7 +7,7 @@ backgroundImage: "/assets/img/grave.jpg"
 ---
 Es gab keine Zeit in meinem Leben, in der ich *American Pie* nicht gekannt hätte. Dieses Lied war von Anfang an ein Lied für die Ewigkeit. Und wurde oft im Radio gespielt, nicht nur bei Mel Sondock, wenn es bei den Oldies um den Buchstaben M ging.
 
-Dagegen kann ich mich ganz genau an den Tag erinnern, an dem ich das erste Mal *Vincent* bewusst gehört habe, vermutlich irgendwann 1974. (Vincent wurde zusammen mit Vincent veröffentlicht, 1971.) Ich sehe mich da sitzen mit meinem Cassettenrecorder und immer wieder zurückspulen, um den Text zu verstehn.
+Dagegen kann ich mich ganz genau an den Tag erinnern, an dem ich das erste Mal *Vincent* bewusst gehört habe, vermutlich irgendwann 1974. (Vincent wurde zusammen mit American Pie veröffentlicht, 1971.) Ich sehe mich da sitzen mit meinem Cassettenrecorder und immer wieder zurückspulen, um den Text zu verstehn.
 
 <ul class="no-bullets">
 <i>
