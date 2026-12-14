@@ -1,6 +1,6 @@
 ---
 title: "Midnight Train"
-date: "2026-12-09"
+date: "2026-12-14"
 tags: ["levity","obi"]
 keywords: ["Farrah Fawcett","Lee Majors","Barbara Stanwyck"]
 backgroundImage: "/assets/img/grave.jpg"
