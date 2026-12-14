@@ -12,3 +12,5 @@ Aber irgendwas anderes war da doch noch? Ach ja, *The Big Valley*. Und darum hab
 Eigentlich wollte ich mir das nur bis zum ersten Auftauchen von Barabara Stanwyck ansehen, blieb aber doch bis zum Schluss. Für eine Westernfernsehfolge der 60er gar nicht so schlecht. Besonders als Linda versucht, Heath zu verführen, um damit zu beweisen, dass er kein Bruder sein kann, nehme ich an. Aber der ist entweder zu clever oder tatsächlich vom Inzesttabu beseelt.
 
 Es geht um eine böse Eisenbahngesellschaft. Leider ist Barbara eher nicht so gut, aber Lee definitiv (ein bisschen wie Paul Newmann), noch besser aber Richard Long, als der schlaue Bruder. Mal sehen, vielleicht schaue ich mir noch mehr Folgen an, besser als immer nur Raumschiff Enterprise.
+
+Lee und Farah, lese ich, haben *Midnight Train to Georgia* inspiriert. Und das ist sicher allemal wichtiger als alles, was die beiden so gespielt haben.
